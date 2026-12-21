@@ -194,3 +194,6 @@ footer { text-align: center; padding: 2rem; font-size: .85rem; color: var(--mute
   .nav nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 0; }
   .page-head { padding-top: 3rem; text-align: center; }
 }
+.profiles { margin-top: 2rem; color: var(--muted); font-size: .95rem; }
+.profiles a { color: var(--accent); }
+.page-head .buttons { margin-top: 1.2rem; }
