@@ -1,6 +1,7 @@
 // Typing effect in the hero
 const words = ["Mechanical Engineer.", "CFD researcher.", "Graduate Teaching Assistant.", "aerodynamics enthusiast."];
 const typed = document.getElementById("typed");
+if (typed) {
 let w = 0, c = 0, deleting = false;
 
 function type() {
@@ -13,6 +14,7 @@ function type() {
   setTimeout(type, deleting ? 45 : 90);
 }
 type();
+}
 
 // Fade sections in as they scroll into view
 const observer = new IntersectionObserver((entries) => {
