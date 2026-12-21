@@ -106,6 +106,9 @@ h2 { font-size: clamp(1.3rem, 3vw, 2rem); color: var(--muted); font-weight: 600;
 .folder { font-size: 1.8rem; }
 .project-top a { font-size: 1.3rem; color: var(--muted); transition: color .2s; }
 .project-top a:hover { color: var(--accent); }
+.project-top .links { display: flex; gap: .9rem; align-items: center; }
+.project-top .links a { font-family: "Fira Code", monospace; font-size: 1.05rem; }
+.project h4 a:hover { color: var(--accent); }
 .project h4 { color: var(--head); font-size: 1.2rem; margin-bottom: .5rem; }
 .project p { color: var(--muted); font-size: .95rem; flex: 1; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.2rem; }
