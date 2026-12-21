@@ -4,100 +4,129 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Research | Ashraf Mahmud Rayed</title>
-  <meta name="description" content="Research projects of Ashraf Mahmud Rayed in CFD, aerodynamics and surrogate modeling." />
+  <meta name="description" content="Research of Ashraf Mahmud Rayed: CFD, rotorcraft aerodynamics, surrogate modeling and compact numerical schemes." />
   <link rel="icon" href="https://avatars.githubusercontent.com/u/99086306?v=4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <a href="index.html" class="logo">&lt;Rayed /&gt;</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="research.html" class="active" aria-current="page">Research</a>
-      <a href="publications.html">Publications</a>
-      <a href="experience.html">Experience</a>
-      <a href="achievements.html">Achievements</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ashraf Mahmud Rayed</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="research.html" class="active" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="videos.html">Videos</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="wrap">
     <section class="page-head">
-      <p class="hello">// research</p>
       <h1>Research</h1>
-      <p class="lead">My work in computational fluid dynamics, aerodynamics, and physics-based and data-driven surrogate modeling.</p>
+      <p class="lead">I build computational tools for aerodynamics: high-fidelity CFD, fast surrogate models trained on it, and the numerical methods underneath. Current work is in the High-Performance Computing Laboratory at The University of Toledo.</p>
     </section>
 
-    <section id="research" class="reveal">
-      <ul class="interests">
-        <li>Computational Fluid Dynamics</li>
-        <li>Aerodynamics</li>
-        <li>Physics-Based &amp; Data-Driven Surrogate Modeling</li>
-        <li>Aeroacoustics</li>
-      </ul>
+    <section class="section">
+      <h2>Current research</h2>
+      <div class="callout" style="margin-bottom:22px">
+        <h3>High-Performance Computing Laboratory · The University of Toledo</h3>
+        <p>Graduate Research Assistant with <b>Prof. Chunhua Sheng</b> (Director). The lab develops CFD methods and tools for aerodynamics, including numerical algorithms for structured and unstructured grids, turbulence and transition modeling, and rotor flows.</p>
+      </div>
       <div class="projects">
         <article class="project">
-          <div class="project-top"><span class="folder">🌀</span><span class="when">Oct 2026 – Present</span></div>
-          <h4>Prefactorization of Combined Compact Differencing Schemes</h4>
-          <p>Splitting CCD schemes into independent forward and backward sweeps to cut computational cost while keeping accuracy and dispersion properties, with stable boundary treatments for aeroacoustics.</p>
-          <ul class="tags"><li>Prof. Ray Hixon</li><li>UToledo</li></ul>
+          <div class="thumb-art"><svg viewBox="0 0 100 60"><g fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--accent)"><ellipse cx="50" cy="20" rx="40" ry="6"/><ellipse cx="50" cy="34" rx="40" ry="6"/><line x1="50" y1="14" x2="50" y2="52"/></g></svg></div>
+          <div><h3>CFD-based multilayer surrogate modeling for rotorcraft aerodynamics</h3><div class="meta">Prof. Chunhua Sheng · High-Performance Computing Laboratory · 2026 – present</div><p>Combining physics-based simulation and machine learning to predict rotor aerodynamics quickly enough for design and, eventually, a rotorcraft digital twin.</p><ul><li>CFD simulations with an in-house flow solver</li><li>Unstructured computational grids generated with SolidMesh (AFLR)</li><li>A multilayer surrogate model for efficient aerodynamic prediction and design</li></ul>
+          <div class="btns"><a class="btn video-btn" href="https://www.youtube.com/shorts/eE-oPPI4w3I" target="_blank" rel="noopener">▶ Co-axial rotor clip</a></div></div>
         </article>
         <article class="project">
-          <div class="project-top"><span class="folder">🚁</span><span class="when">Aug – Nov 2026</span></div>
-          <h4>CFD-Based Multilayer Surrogate Modeling for Rotorcraft</h4>
-          <p>Ran CFD simulations with an in-house flow solver on unstructured grids generated in SolidMesh, and built a multilayer surrogate model toward a rotorcraft digital twin.</p>
-          <ul class="tags"><li>Prof. Chunhua Sheng</li><li>UToledo</li></ul>
-        </article>
-        <article class="project">
-          <div class="project-top"><span class="folder">✈️</span><span class="when">Jun – Nov 2023</span></div>
-          <h4>Advanced UAV Structural Analysis</h4>
-          <p>FEA of UAV structures for vibration and fatigue, MATLAB image processing for precision agriculture, and aerodynamic assessment of design changes. Funded by the Government of India.</p>
-          <ul class="tags"><li>CUET</li><li>NITTTR Chennai</li></ul>
-        </article>
-        <article class="project">
-          <div class="project-top"><span class="folder">🐦</span><span class="when">B.Sc. Thesis</span></div>
-          <h4>Mechanical Bird with a Scotch Yoke Mechanism</h4>
-          <p>Computational analysis and topology optimization of a flapping mechanism in ANSYS, comparing carbon fiber, PLA and ABS designs. Published as an SAE Technical Paper.</p>
-          <ul class="tags"><li>Prof. Md. Mahbubul Alam</li><li>CUET</li></ul>
-        </article>
-        <article class="project">
-          <div class="project-top"><span class="folder">🚌</span><span class="when">Apr 2020 – Nov 2021</span></div>
-          <h4>GPS-Based Driving Cycle for Chattogram City Buses</h4>
-          <p>University Grants Commission project: evaluated bus routes and analyzed GPS data to develop a representative driving cycle for intra-city buses.</p>
-          <ul class="tags"><li>Prof. Md. Sanaul Rabbi</li><li>CUET</li></ul>
+          <div class="thumb-art"><svg viewBox="0 0 100 60"><path d="M0 30 Q12.5 5 25 30 T50 30 T75 30 T100 30" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--accent)"/><g fill="currentColor" style="color:var(--gold)"><circle cx="12.5" cy="17" r="2"/><circle cx="37.5" cy="43" r="2"/><circle cx="62.5" cy="17" r="2"/><circle cx="87.5" cy="43" r="2"/></g></svg></div>
+          <div><h3>Prefactorization of combined compact differencing (CCD) schemes</h3><div class="meta">Collaboration with Prof. Ray Hixon · The University of Toledo · Oct 2026 – present</div><p>High-order compact schemes are accurate but costly. This work splits CCD schemes into independent forward and backward sweeps to cut computational cost while preserving accuracy and dispersion properties.</p><ul><li>Numerical validation of the prefactorized schemes</li><li>Stable boundary treatments for computational aeroacoustics</li></ul>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="projects" class="reveal">
-      <h3 class="title">Side projects</h3>
+    <section class="section">
+      <h2>Upcoming</h2>
+      <div class="upcoming">
+        <div class="up-card"><span class="status">In progress</span><h3>Multilayer surrogate model for rotorcraft aerodynamics</h3>
+          <p>Validating the surrogate against high-fidelity CFD and extending it toward a rotorcraft digital twin.</p></div>
+        <div class="up-card"><span class="status">In progress</span><h3>Co-axial rotor CFD</h3>
+          <p>Geometry and unstructured grid preparation (SolidMesh) ahead of full CFD runs of co-axial rotor configurations.</p></div>
+        <div class="up-card"><span class="status">In progress</span><h3>Prefactorized compact schemes for aeroacoustics</h3>
+          <p>Numerical validation and stable boundary treatments for prefactorized combined compact differencing schemes, with Prof. Ray Hixon.</p></div>
+        <div class="up-card"><span class="status">Coming soon</span><h3>Trustworthy neural fluid surrogates</h3>
+          <p>Publication of the accepted conformal-prediction work on spatially adaptive uncertainty quantification for neural fluid surrogates.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Research in motion</h2>
+      <p class="hint">Short clips from my work. Hover to play, or tap to open on YouTube.</p>
+      <div class="motion-grid">
+        <div class="motion">
+          <a class="video" data-yt="eE-oPPI4w3I" href="https://www.youtube.com/shorts/eE-oPPI4w3I" target="_blank" rel="noopener" aria-label="Co-axial rotor: pre-stage before CFD run (1)"><img src="https://i.ytimg.com/vi/eE-oPPI4w3I/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span></a>
+          <h3><a href="https://www.youtube.com/shorts/eE-oPPI4w3I" target="_blank" rel="noopener">Co-axial rotor: pre-stage before CFD run (1)</a></h3>
+        </div>
+        <div class="motion">
+          <a class="video" data-yt="eBEYQFpdWGM" href="https://www.youtube.com/shorts/eBEYQFpdWGM" target="_blank" rel="noopener" aria-label="Co-axial rotor: pre-stage before CFD run (2)"><img src="https://i.ytimg.com/vi/eBEYQFpdWGM/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span></a>
+          <h3><a href="https://www.youtube.com/shorts/eBEYQFpdWGM" target="_blank" rel="noopener">Co-axial rotor: pre-stage before CFD run (2)</a></h3>
+        </div>
+        <div class="motion">
+          <a class="video" data-yt="IKylogdk0rw" href="https://www.youtube.com/watch?v=IKylogdk0rw" target="_blank" rel="noopener" aria-label="VTOL UAVs: balancing mass, performance and manufacturability"><img src="https://i.ytimg.com/vi/IKylogdk0rw/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span></a>
+          <h3><a href="https://www.youtube.com/watch?v=IKylogdk0rw" target="_blank" rel="noopener">VTOL UAVs: balancing mass, performance and manufacturability</a></h3>
+        </div>
+        <div class="motion">
+          <a class="video" data-yt="60ZtH6zNsfQ" href="https://www.youtube.com/watch?v=60ZtH6zNsfQ" target="_blank" rel="noopener" aria-label="Energy optimization"><img src="https://i.ytimg.com/vi/60ZtH6zNsfQ/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span></a>
+          <h3><a href="https://www.youtube.com/watch?v=60ZtH6zNsfQ" target="_blank" rel="noopener">Energy optimization</a></h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Past research</h2>
       <div class="projects">
         <article class="project">
-          <div class="project-top"><span class="folder">✅</span>
-            <span class="links">
-              <a href="https://github.com/RayedAshraf/todo-app" target="_blank" rel="noopener" aria-label="Source code" title="Source code">&lt;/&gt;</a>
-              <a href="https://rayedashraf.github.io/todo-app/" target="_blank" rel="noopener" aria-label="Live demo" title="Live demo">↗</a>
-            </span></div>
-          <h4><a href="https://rayedashraf.github.io/todo-app/" target="_blank" rel="noopener">To-Do App</a></h4>
-          <p>A to-do list with color-coded priorities, drag-and-drop reordering, search, filters and dark mode.</p>
-          <ul class="tags"><li>JavaScript</li><li>CSS</li></ul>
+          <a class="video " href="https://www.youtube.com/watch?v=rtNxrujm9_o" target="_blank" rel="noopener" aria-label="Watch: Artificial Intelligence (AI) and Vertical Take-Off and Landing (VTOL) Design"><img src="https://i.ytimg.com/vi/rtNxrujm9_o/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span><span class="dur">7:19</span></a>
+          <div><h3>UAV structural analysis and design</h3><div class="meta">CUET, Bangladesh &amp; NITTTR Chennai, India · Government of India grant · Jun – Nov 2023</div><p>Finite element analysis of UAV structures for vibration, buckling and fatigue; MATLAB image processing for UAV-based precision agriculture; and the aerodynamic impact of design changes.</p>
+          <div class="btns"><a class="btn" href="https://doi.org/10.1051/smdo/2021020" target="_blank" rel="noopener">Paper: UAV structure</a><a class="btn" href="https://doi.org/10.1063/5.0156841" target="_blank" rel="noopener">Paper: Quadcopter</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=rtNxrujm9_o" target="_blank" rel="noopener">▶ Video</a></div></div>
         </article>
         <article class="project">
-          <div class="project-top"><span class="folder">🌐</span>
-            <a href="https://github.com/RayedAshraf/RayedAshraf.github.io" target="_blank" rel="noopener" aria-label="Source code">↗</a></div>
-          <h4>This Website</h4>
-          <p>Built with plain HTML, CSS and JavaScript, and hosted for free on GitHub Pages.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="thumb-art"><svg viewBox="0 0 100 60"><g fill="none" stroke="currentColor" stroke-width="2" style="color:var(--accent)"><path d="M10 30 Q30 5 50 30 Q70 5 90 30"/><circle cx="50" cy="42" r="8"/><line x1="50" y1="30" x2="50" y2="34"/></g></svg></div>
+          <div><h3>Mechanical bird with a Scotch Yoke flapping mechanism</h3><div class="meta">B.Sc. thesis · Prof. Md. Mahbubul Alam, CUET</div><p>Computational analysis and topology optimization of a flapping mechanism in ANSYS, comparing carbon fiber, PLA and ABS designs under varying conditions.</p>
+          <div class="btns"><a class="btn" href="https://doi.org/10.4271/2024-01-2264" target="_blank" rel="noopener">Paper: SAE 2024</a><a class="btn" href="https://doi.org/10.47953/sae-pp-00356" target="_blank" rel="noopener">Preprint</a></div></div>
+        </article>
+        <article class="project">
+          <a class="video " href="https://www.youtube.com/watch?v=EpWGmspOffk" target="_blank" rel="noopener" aria-label="Watch: How Topology Optimization Turns a Car Wheel into a Power Generator (Zero Net Weight Gain)"><img src="https://i.ytimg.com/vi/EpWGmspOffk/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span><span class="dur">8:57</span></a>
+          <div><h3>Sustainable wheel for maneuverability and power generation</h3><div class="meta">CUET · ICCT 2023 (Springer)</div><p>Topology optimization of a car wheel so that it can generate power with zero net weight gain.</p>
+          <div class="btns"><a class="btn" href="https://doi.org/10.1007/978-3-031-59164-8_5" target="_blank" rel="noopener">Paper</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=EpWGmspOffk" target="_blank" rel="noopener">▶ Video</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=eHqaOmoysoY" target="_blank" rel="noopener">▶ বাংলা</a></div></div>
+        </article>
+        <article class="project">
+          <a class="video " href="https://www.youtube.com/watch?v=sRbKP7_06Ro" target="_blank" rel="noopener" aria-label="Watch: Chattogram Megacity Traffic &amp; Bus Diagnostics | GPS-Based Driving Cycle Study"><img src="https://i.ytimg.com/vi/sRbKP7_06Ro/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span><span class="dur">8:03</span></a>
+          <div><h3>GPS-based driving cycle for Chattogram city buses</h3><div class="meta">University Grants Commission project · Prof. Md. Sanaul Rabbi, CUET · 2020 – 2021</div><p>Evaluated bus routes and analyzed GPS data to build a representative driving cycle for intra-city buses in Chattogram.</p>
+          <div class="btns"><a class="btn" href="https://doi.org/10.1016/j.jer.2025.10.014" target="_blank" rel="noopener">Paper</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=sRbKP7_06Ro" target="_blank" rel="noopener">▶ Video</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=rCr8cK-aNyk" target="_blank" rel="noopener">▶ বাংলা</a></div></div>
+        </article>
+        <article class="project">
+          <a class="video " href="https://www.youtube.com/watch?v=Pj4qkGxhOnw" target="_blank" rel="noopener" aria-label="Watch: LNG Transportation &amp; Risk Management in Bangladesh: The Most Effective Strategy"><img src="https://i.ytimg.com/vi/Pj4qkGxhOnw/hqdefault.jpg" alt="" loading="lazy" /><span class="play"><span></span></span><span class="dur">2:13</span></a>
+          <div><h3>LNG transportation and risk management</h3><div class="meta">Case study, Bangladesh · 2023</div><p>Compared alternative ways of transporting liquefied natural gas in Bangladesh and the risks of each.</p>
+          <div class="btns"><a class="btn" href="https://doi.org/10.26502/jesph.96120181" target="_blank" rel="noopener">Paper</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=Pj4qkGxhOnw" target="_blank" rel="noopener">▶ Video</a><a class="btn video-btn" href="https://www.youtube.com/watch?v=v82VLofkliU" target="_blank" rel="noopener">▶ বাংলা</a></div></div>
         </article>
       </div>
     </section>
   </main>
 
-  <footer>Designed &amp; built by Ashraf Mahmud Rayed · <span id="year"></span></footer>
-
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span class="year"></span> Ashraf Mahmud Rayed</span>
+      <span><a href="mailto:ashrafmahmudrayed@gmail.com">Email</a> · <a href="https://scholar.google.com/citations?user=VJKZJlMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0002-4187-1158" target="_blank" rel="noopener">ORCID</a> · <a href="https://www.youtube.com/@mechatroidal" target="_blank" rel="noopener">YouTube</a></span>
+    </div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

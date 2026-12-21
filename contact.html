@@ -8,43 +8,52 @@
   <link rel="icon" href="https://avatars.githubusercontent.com/u/99086306?v=4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <a href="index.html" class="logo">&lt;Rayed /&gt;</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="research.html">Research</a>
-      <a href="publications.html">Publications</a>
-      <a href="experience.html">Experience</a>
-      <a href="achievements.html">Achievements</a>
-      <a href="contact.html" class="active" aria-current="page">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ashraf Mahmud Rayed</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="videos.html">Videos</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="wrap">
     <section class="page-head">
-      <p class="hello">// contact</p>
       <h1>Contact</h1>
-      <p class="lead">I'm open to research collaborations, discussions about CFD and aerodynamics, and academic opportunities.</p>
+      <p class="lead">I'm happy to talk about research collaborations, CFD and aerodynamics, or academic opportunities.</p>
     </section>
-
-    <section id="contact" class="reveal contact">
-      
-      <div class="buttons center">
-        <a class="btn primary" href="mailto:ashrafmahmudrayed@gmail.com">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/amrayed/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/RayedAshraf" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://scholar.google.com/citations?user=VJKZJlMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+    <section class="section">
+      <div class="contact-card">
+        <h2>Email</h2>
+        <a class="email" href="mailto:ashrafmahmudrayed@gmail.com">ashrafmahmudrayed@gmail.com</a>
+        <p class="muted">High-Performance Computing Laboratory<br />Department of Mechanical, Industrial and Manufacturing Engineering<br />The University of Toledo</p>
+        <div class="links">
+          <a class="chip" href="mailto:ashrafmahmudrayed@gmail.com">✉ Email</a>
+          <a class="chip" href="https://scholar.google.com/citations?user=VJKZJlMAAAAJ&amp;hl=en" target="_blank" rel="noopener">🎓 Google Scholar</a>
+          <a class="chip" href="https://orcid.org/0000-0002-4187-1158" target="_blank" rel="noopener">ORCID</a>
+          <a class="chip" href="https://www.linkedin.com/in/amrayed/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="chip" href="https://www.youtube.com/@mechatroidal" target="_blank" rel="noopener">▶ YouTube</a>
+          <a class="chip" href="https://github.com/RayedAshraf" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
-      <p class="location">📍 Toledo, Ohio, USA</p>
     </section>
   </main>
 
-  <footer>Designed &amp; built by Ashraf Mahmud Rayed · <span id="year"></span></footer>
-
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span class="year"></span> Ashraf Mahmud Rayed</span>
+      <span><a href="mailto:ashrafmahmudrayed@gmail.com">Email</a> · <a href="https://scholar.google.com/citations?user=VJKZJlMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0002-4187-1158" target="_blank" rel="noopener">ORCID</a> · <a href="https://www.youtube.com/@mechatroidal" target="_blank" rel="noopener">YouTube</a></span>
+    </div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
