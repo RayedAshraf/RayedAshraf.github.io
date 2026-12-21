@@ -1,5 +1,5 @@
 // Typing effect in the hero
-const words = ["student.", "beginner developer.", "lifelong learner.", "future engineer."];
+const words = ["Mechanical Engineer.", "CFD researcher.", "Graduate Teaching Assistant.", "aerodynamics enthusiast."];
 const typed = document.getElementById("typed");
 let w = 0, c = 0, deleting = false;
 

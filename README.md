@@ -1,6 +1,6 @@
 # 🌐 My Portfolio
 
-My personal portfolio website, built with plain **HTML**, **CSS** and **JavaScript** and hosted on **GitHub Pages**.
+Personal academic website of **Ashraf Mahmud Rayed**, M.S. student in Mechanical Engineering at The University of Toledo. Built with plain **HTML**, **CSS** and **JavaScript** and hosted on **GitHub Pages**.
 
 🔗 **Live site:** https://rayedashraf.github.io
 

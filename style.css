@@ -134,3 +134,46 @@ footer { text-align: center; padding: 2rem; font-size: .85rem; color: var(--mute
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Academic sections ---------- */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; margin-top: 1.6rem; }
+.stats div { text-align: center; padding: 1rem; border-radius: 10px; background: rgba(79,157,255,.06); border: 1px solid rgba(79,157,255,.15); }
+.stats strong { display: block; font-size: 1.5rem; color: var(--head); }
+.stats span { font-size: .82rem; color: var(--muted); }
+
+.interests { list-style: none; display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: 2rem; }
+.interests li { padding: .4rem 1rem; border-radius: 999px; font-size: .9rem; color: var(--head);
+  border: 1px solid rgba(169,116,255,.4); background: rgba(169,116,255,.08); }
+.when { font-family: "Fira Code", monospace; font-size: .78rem; color: var(--muted); }
+
+.subhead { color: var(--head); font-size: 1.1rem; margin: 1.8rem 0 1rem; }
+.card .subhead, .two-col > div > .subhead:first-child { margin-top: 0; }
+
+.pubs { padding-left: 1.4rem; }
+.pubs li { margin-bottom: 1rem; color: var(--muted); font-size: .95rem; padding-left: .3rem; }
+.pubs li b { color: var(--text); }
+.pubs .ptitle { color: var(--head); }
+.pubs a { color: var(--accent); font-family: "Fira Code", monospace; font-size: .8rem; margin-left: .3rem; }
+.pubs a:hover { text-decoration: underline; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.timeline { border-left: 2px solid rgba(79,157,255,.3); padding-left: 1.3rem; }
+.timeline .item { position: relative; margin-bottom: 1.6rem; }
+.timeline .item::before { content: ""; position: absolute; left: -1.75rem; top: .45rem; width: 10px; height: 10px;
+  border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.timeline h5 { color: var(--head); font-size: 1rem; }
+.timeline .meta { font-size: .85rem; color: var(--accent); margin-bottom: .3rem; }
+.timeline p { font-size: .92rem; color: var(--muted); }
+
+.list { list-style: none; }
+.list li { margin-bottom: .8rem; font-size: .93rem; color: var(--muted); }
+.list b { color: var(--head); font-weight: 600; }
+
+.buttons.center { justify-content: center; }
+.contact .location { margin-top: 1.5rem; margin-bottom: 0; }
+
+@media (max-width: 720px) {
+  .two-col { grid-template-columns: 1fr; }
+  .nav { flex-direction: column; gap: .5rem; }
+  .nav nav a { margin: 0 .5rem; }
+}
